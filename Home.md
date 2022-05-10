@@ -1,0 +1,41 @@
+PollyWiki中文翻译
+1. 1Home
+2. Polly RoadMap
+3. Contributing
+3.1 Git Workflow
+3.2 Fix your line endings!
+4. 瞬时错误处理与主动式弹性工程(Transient fault handling and proactive resilience engineering)
+1. Supported targets
+1. Retry
+1. Retry with jitter
+1. Circuit Breaker
+1. Advanced Circuit Breaker
+1. Timeout
+1. Bulkhead
+1. Cache
+1. Implementing new cache providers
+1. Implementing cache serializers
+1. Anonymising and de timestamping cached data
+1. Avoiding cache repopulation request storms
+1. Rate-Limit
+1. Fallback
+1. PolicyWrap
+1. NoOp
+1. PolicyRegistry
+1. Dynamic reconfiguration during running
+1. Polly and HttpClientFactory
+1. Asynchronous action execution
+1. Avoid compiler gotchas mixing sync and async execution
+1. Handling InnerExceptions and AggregateExceptions
+1. Statefulness of policies
+1. Keys and Context Data
+1. Non generic and generic policies
+1. Polly and interfaces
+1. Some policy patterns
+1. Debugging with Polly in Visual Studio
+1. Unit-testing with Polly
+1. Unit-testing with Polly - with examples
+1. Polly concept and architecture
+1. Polly v6 breaking changes
+1. Polly v7 breaking changes
+1. DISCUSSION PROPOSAL- Polly eventing and metrics architecture
