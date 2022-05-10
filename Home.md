@@ -2,8 +2,8 @@ PollyWiki中文翻译
 1. 1Home
 2. Polly RoadMap
 3. Contributing
-3.1 Git Workflow
-3.2 Fix your line endings!
+> 3.1 Git Workflow
+> 3.2 Fix your line endings!
 4. 瞬时错误处理与主动式弹性工程(Transient fault handling and proactive resilience engineering)
 1. Supported targets
 1. Retry
