@@ -4,7 +4,7 @@ PollyWiki中文翻译
 3. Contributing
 > 3.1 Git Workflow
 > 3.2 Fix your line endings!
-4. [瞬时错误处理与主动弹性的工程实践](https://github.com/zjc-china/Polly/wiki/%E9%80%9A%E8%BF%87%E9%87%8D%E8%AF%95%E5%92%8C%E6%96%AD%E8%B7%AF%E5%99%A8%E5%A4%84%E7%90%86%E7%9E%AC%E6%97%B6%E9%94%99%E8%AF%AF)
+4. [瞬时错误处理与主动弹性的工程实践](https://github.com/zjc-china/Polly/wiki/%E7%9E%AC%E6%97%B6%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86%E4%B8%8E%E4%B8%BB%E5%8A%A8%E5%BC%B9%E6%80%A7%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5)
 5. Supported targets
 6. [重试](https://github.com/zjc-china/Polly/wiki/%E9%87%8D%E8%AF%95)
 1. Retry with jitter
